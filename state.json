@@ -1011,6 +1011,7 @@
       "sku": "43818655",
       "states": [
         "NSW",
+        "QLD",
         "WA"
       ],
       "status": "limited",
@@ -1096,13 +1097,14 @@
       "states": [
         "ACT",
         "NSW",
+        "NT",
         "QLD",
         "SA",
         "TAS",
         "VIC",
         "WA"
       ],
-      "status": "limited",
+      "status": "in_stock",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Booster - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-sleeved-booster-assorted-43848676/",
       "was_price": null
@@ -1116,6 +1118,7 @@
       "sku": "43848683",
       "states": [
         "NSW",
+        "NT",
         "QLD",
         "SA",
         "VIC",
@@ -1151,6 +1154,7 @@
       "sku": "43848737",
       "states": [
         "NSW",
+        "NT",
         "WA"
       ],
       "status": "limited",
