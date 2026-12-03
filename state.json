@@ -53,17 +53,8 @@
       "price": 30.0,
       "release": "2026-11-26",
       "sku": "43451630",
-      "states": [
-        "ACT",
-        "NSW",
-        "NT",
-        "QLD",
-        "SA",
-        "TAS",
-        "VIC",
-        "WA"
-      ],
-      "status": "preorder",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: Triple Whammy Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-triple-whammy-tin-assorted-43451630/",
       "was_price": null
@@ -869,8 +860,12 @@
       "price": 44.0,
       "release": "2026-09-04",
       "sku": "43814121",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "SA",
+        "VIC"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: Mega Evolution - Ascended Heroes Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-tin-assorted-43814121/",
       "was_price": null
@@ -888,6 +883,19 @@
       "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Pokemon ex Box - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-pokemon-ex-box-assorted-43818549/",
+      "was_price": null
+    },
+    "43818556": {
+      "clearance": false,
+      "first_seen": "2026-12-03T16:49:20+00:00",
+      "image": "https://assets.kmart.com.au/transform/bbbf107c-6861-4221-b157-95dcce9feabf/43818556-1?io=transform:extend,width:580,height:725",
+      "price": 20.0,
+      "release": null,
+      "sku": "43818556",
+      "states": [],
+      "status": "unavailable",
+      "title": "Pokemon Trading Card Game: 30th Celebration Knock Out Collection",
+      "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-knock-out-collection-43818556/",
       "was_price": null
     },
     "43818563": {
@@ -991,6 +999,7 @@
       "sku": "43818631",
       "states": [
         "NSW",
+        "QLD",
         "WA"
       ],
       "status": "limited",
@@ -1094,7 +1103,7 @@
       "first_seen": "2026-11-21T05:21:48+00:00",
       "image": "https://assets.kmart.com.au/transform/caa7b309-c279-4608-8fa0-353967522507/43848683-1?io=transform:extend,width:580,height:725",
       "price": 26.0,
-      "release": "2026-11-06",
+      "release": null,
       "sku": "43848683",
       "states": [],
       "status": "unavailable",
