@@ -51,10 +51,19 @@
       "first_seen": "2026-11-21T05:21:48+00:00",
       "image": "https://assets.kmart.com.au/transform/7b457b82-553b-477a-abeb-52200ac86951/43451630-1?io=transform:extend,width:580,height:725",
       "price": 30.0,
-      "release": null,
+      "release": "2026-11-26",
       "sku": "43451630",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "ACT",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "status": "preorder",
       "title": "Pokemon Trading Card Game: Triple Whammy Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-triple-whammy-tin-assorted-43451630/",
       "was_price": null
