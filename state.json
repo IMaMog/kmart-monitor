@@ -998,8 +998,6 @@
       "sku": "43818631",
       "states": [
         "NSW",
-        "QLD",
-        "TAS",
         "WA"
       ],
       "status": "limited",
@@ -1016,7 +1014,6 @@
       "sku": "43818655",
       "states": [
         "NSW",
-        "QLD",
         "WA"
       ],
       "status": "limited",
