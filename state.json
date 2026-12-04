@@ -979,8 +979,12 @@
       "price": 40.0,
       "release": "2026-10-30",
       "sku": "43818624",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "QLD",
+        "SA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Battle Deck - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-battle-deck-assorted-43818624/",
       "was_price": null
@@ -1073,8 +1077,10 @@
       "price": 299.0,
       "release": "2026-11-06",
       "sku": "43848669",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "WA"
+      ],
+      "status": "limited",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign 36 Booster Display",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-36-booster-display-43848669/",
       "was_price": null
