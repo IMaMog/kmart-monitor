@@ -860,11 +860,8 @@
       "price": 44.0,
       "release": "2026-09-04",
       "sku": "43814121",
-      "states": [
-        "NSW",
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: Mega Evolution - Ascended Heroes Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-tin-assorted-43814121/",
       "was_price": null
