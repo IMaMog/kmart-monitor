@@ -996,10 +996,8 @@
       "price": 80.0,
       "release": "2026-11-20",
       "sku": "43818631",
-      "states": [
-        "NSW"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Ditto Premium Collection",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-ditto-premium-collection-43818631/",
       "was_price": null
@@ -1011,11 +1009,8 @@
       "price": 60.0,
       "release": "2026-11-20",
       "sku": "43818655",
-      "states": [
-        "NSW",
-        "WA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon TCG: 30th Celebration Figure Collection - Mew / Mewtwo - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-30th-celebration-figure-collection-mew-mewtwo-assorted-43818655/",
       "was_price": null
@@ -1027,13 +1022,8 @@
       "price": 45.0,
       "release": "2026-11-06",
       "sku": "43818662",
-      "states": [
-        "NSW",
-        "NT",
-        "SA",
-        "WA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon TCG: 30th Celebration Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-30th-celebration-tin-assorted-43818662/",
       "was_price": null
