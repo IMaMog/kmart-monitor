@@ -1,10 +1,9 @@
 {
   "board_message_ids": [
-    "1577909726245814432",
-    "1577909730402377759",
-    "1577909736588845147",
-    "1577909741391314956",
-    "1577909746353311765"
+    "1579637007867584583",
+    "1579637011843784725",
+    "1579637016956768368",
+    "1579637021218046172"
   ],
   "products": {
     "43172382": {
@@ -860,8 +859,11 @@
       "price": 44.0,
       "release": "2026-09-04",
       "sku": "43814121",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "SA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: Mega Evolution - Ascended Heroes Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-tin-assorted-43814121/",
       "was_price": null
@@ -901,11 +903,8 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818563",
-      "states": [
-        "NSW",
-        "QLD"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Poster Collection",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-poster-collection-43818563/",
       "was_price": null
@@ -917,11 +916,8 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818570",
-      "states": [
-        "NSW",
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Tech Sticker Collection - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-tech-sticker-collection-assorted-43818570/",
       "was_price": null
@@ -948,10 +944,8 @@
       "price": 20.0,
       "release": "2026-10-02",
       "sku": "43818600",
-      "states": [
-        "NSW"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Mini Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-mini-tin-assorted-43818600/",
       "was_price": null
