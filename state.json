@@ -1,9 +1,10 @@
 {
   "board_message_ids": [
-    "1579637007867584583",
-    "1579637011843784725",
-    "1579637016956768368",
-    "1579637021218046172"
+    "1579712940884631574",
+    "1579712944848244860",
+    "1579712949642076200",
+    "1579712953681448963",
+    "1579712957636677634"
   ],
   "products": {
     "43172382": {
@@ -903,8 +904,11 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818563",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "QLD"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Poster Collection",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-poster-collection-43818563/",
       "was_price": null
@@ -916,8 +920,11 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818570",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "SA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Tech Sticker Collection - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-tech-sticker-collection-assorted-43818570/",
       "was_price": null
@@ -944,8 +951,10 @@
       "price": 20.0,
       "release": "2026-10-02",
       "sku": "43818600",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Mini Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-mini-tin-assorted-43818600/",
       "was_price": null
