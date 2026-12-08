@@ -903,11 +903,8 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818563",
-      "states": [
-        "NSW",
-        "QLD"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Poster Collection",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-poster-collection-43818563/",
       "was_price": null
@@ -919,11 +916,8 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818570",
-      "states": [
-        "NSW",
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Tech Sticker Collection - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-tech-sticker-collection-assorted-43818570/",
       "was_price": null
@@ -950,10 +944,8 @@
       "price": 20.0,
       "release": "2026-10-02",
       "sku": "43818600",
-      "states": [
-        "NSW"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Mini Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-mini-tin-assorted-43818600/",
       "was_price": null
@@ -1030,10 +1022,8 @@
       "price": 54.0,
       "release": "2026-10-02",
       "sku": "43846511",
-      "states": [
-        "NSW"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon TCG: Scarlet & Violet - Shrouded Fable Booster Bundle - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-scarlet-and-violet-shrouded-fable-booster-bundle-assorted-43846511/",
       "was_price": null
