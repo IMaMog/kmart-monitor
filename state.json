@@ -1,10 +1,9 @@
 {
   "board_message_ids": [
-    "1579712940884631574",
-    "1579712944848244860",
-    "1579712949642076200",
-    "1579712953681448963",
-    "1579712957636677634"
+    "1579727127237099683",
+    "1579727130546282538",
+    "1579727135088578601",
+    "1579727138138103837"
   ],
   "products": {
     "43172382": {
@@ -979,12 +978,8 @@
       "price": 40.0,
       "release": "2026-10-30",
       "sku": "43818624",
-      "states": [
-        "NSW",
-        "QLD",
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Battle Deck - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-battle-deck-assorted-43818624/",
       "was_price": null
@@ -1063,10 +1058,8 @@
       "price": 299.0,
       "release": "2026-11-06",
       "sku": "43848669",
-      "states": [
-        "WA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign 36 Booster Display",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-36-booster-display-43848669/",
       "was_price": null
@@ -1117,13 +1110,8 @@
       "price": 100.0,
       "release": "2026-11-06",
       "sku": "43848737",
-      "states": [
-        "NSW",
-        "NT",
-        "QLD",
-        "WA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-elite-trainer-box-43848737/",
       "was_price": null
