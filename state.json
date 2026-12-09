@@ -1,9 +1,10 @@
 {
   "board_message_ids": [
-    "1579727127237099683",
-    "1579727130546282538",
-    "1579727135088578601",
-    "1579727138138103837"
+    "1580048641853489264",
+    "1580048645753933855",
+    "1580048649952698378",
+    "1580048654755172513",
+    "1580048659029041216"
   ],
   "products": {
     "43172382": {
@@ -903,8 +904,11 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818563",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "QLD"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Poster Collection",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-poster-collection-43818563/",
       "was_price": null
@@ -916,8 +920,11 @@
       "price": 30.0,
       "release": "2026-09-17",
       "sku": "43818570",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "SA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Tech Sticker Collection - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-tech-sticker-collection-assorted-43818570/",
       "was_price": null
@@ -944,8 +951,10 @@
       "price": 20.0,
       "release": "2026-10-02",
       "sku": "43818600",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Mini Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-mini-tin-assorted-43818600/",
       "was_price": null
@@ -970,8 +979,12 @@
       "price": 40.0,
       "release": "2026-10-30",
       "sku": "43818624",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "QLD",
+        "SA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Battle Deck - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-battle-deck-assorted-43818624/",
       "was_price": null
@@ -1022,8 +1035,10 @@
       "price": 54.0,
       "release": "2026-10-02",
       "sku": "43846511",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW"
+      ],
+      "status": "limited",
       "title": "Pokemon TCG: Scarlet & Violet - Shrouded Fable Booster Bundle - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-scarlet-and-violet-shrouded-fable-booster-bundle-assorted-43846511/",
       "was_price": null
@@ -1033,10 +1048,19 @@
       "first_seen": "2026-11-21T05:21:48+00:00",
       "image": "https://assets.kmart.com.au/transform/cdea1bfa-f15f-420f-81cf-34fa70f1829a/43848645-1?io=transform:extend,width:580,height:725",
       "price": 20.0,
-      "release": "2026-11-13",
+      "release": "2026-12-02",
       "sku": "43848645",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "ACT",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "status": "preorder",
       "title": "Pokemon TCG: Deck Crafter's Collection",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-deck-crafter's-collection-43848645/",
       "was_price": null
@@ -1048,8 +1072,10 @@
       "price": 299.0,
       "release": "2026-11-06",
       "sku": "43848669",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "WA"
+      ],
+      "status": "limited",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign 36 Booster Display",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-36-booster-display-43848669/",
       "was_price": null
@@ -1059,10 +1085,19 @@
       "first_seen": "2026-11-21T05:21:48+00:00",
       "image": "https://assets.kmart.com.au/transform/512f0d72-5dd9-42a8-b8eb-2dec06b46abd/43848676-1?io=transform:extend,width:580,height:725",
       "price": 8.5,
-      "release": "2026-11-26",
+      "release": "2026-12-02",
       "sku": "43848676",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "ACT",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "status": "preorder",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign Sleeved Booster - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-sleeved-booster-assorted-43848676/",
       "was_price": null
@@ -1100,8 +1135,12 @@
       "price": 100.0,
       "release": "2026-11-06",
       "sku": "43848737",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "NT",
+        "WA"
+      ],
+      "status": "limited",
       "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-mega-evolution-delta-reign-elite-trainer-box-43848737/",
       "was_price": null
