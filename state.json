@@ -1063,8 +1063,17 @@
       "price": 20.0,
       "release": "2026-12-02",
       "sku": "43848645",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "ACT",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "status": "preorder",
       "title": "Pokemon TCG: Deck Crafter's Collection",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-deck-crafter's-collection-43848645/",
       "was_price": null
