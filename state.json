@@ -617,8 +617,8 @@
       "release": "2026-04-10",
       "sku": "43744992",
       "states": [
-        "QLD",
-        "VIC"
+        "NSW",
+        "QLD"
       ],
       "status": "limited",
       "title": "2 Pack Pokemon Trading Card Game: Enhanced Blister",
@@ -880,6 +880,27 @@
       "status": "limited",
       "title": "Pokemon Trading Card Game: Mega Evolution - Ascended Heroes Tin - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-tin-assorted-43814121/",
+      "was_price": null
+    },
+    "43814138": {
+      "clearance": false,
+      "first_seen": "2026-12-11T14:53:11+00:00",
+      "image": "https://assets.kmart.com.au/transform/14004c33-e247-472e-a1e9-573744ca8edf/43814138-1?io=transform:extend,width:580,height:725",
+      "price": 44.0,
+      "release": "2026-12-11",
+      "sku": "43814138",
+      "states": [
+        "ACT",
+        "NSW",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "status": "limited",
+      "title": "Pokemon Trading Card Game: Mega Forces Tin - Assorted",
+      "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-forces-tin-assorted-43814138/",
       "was_price": null
     },
     "43818549": {
@@ -1150,6 +1171,7 @@
       "sku": "43848737",
       "states": [
         "NSW",
+        "SA",
         "WA"
       ],
       "status": "limited",
