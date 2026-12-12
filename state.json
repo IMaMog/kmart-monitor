@@ -647,8 +647,10 @@
       "price": 299.0,
       "release": "2026-05-22",
       "sku": "43756025",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "SA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: Mega Evolution Chaos Rising Booster - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-chaos-rising-booster-assorted-43756025/",
       "was_price": null
@@ -890,7 +892,6 @@
       "release": "2026-12-11",
       "sku": "43814138",
       "states": [
-        "ACT",
         "NSW",
         "QLD",
         "SA",
