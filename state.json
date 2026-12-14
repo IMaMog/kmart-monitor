@@ -164,12 +164,18 @@
     "43580651": {
       "clearance": false,
       "first_seen": "2026-11-21T05:21:48+00:00",
-      "image": "https://assets.kmart.com.au/transform/283cb926-6a37-4cac-8f18-1ee2e06571ca/43580651-1?io=transform:extend,width:580,height:725",
+      "image": "https://assets.kmart.com.au/transform/c67a4004-1ee6-41a5-9814-72066285a758/43580651-1?io=transform:extend,width:580,height:725",
       "price": 44.0,
       "release": "2026-11-28",
       "sku": "43580651",
-      "states": [],
-      "status": "unavailable",
+      "states": [
+        "NSW",
+        "QLD",
+        "SA",
+        "VIC",
+        "WA"
+      ],
+      "status": "limited",
       "title": "Pokemon Trading Card Game: Hop's Zacian Ex Box",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-hop's-zacian-ex-box-43580651/",
       "was_price": null
