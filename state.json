@@ -461,10 +461,8 @@
       "price": 20.0,
       "release": "2026-02-20",
       "sku": "43718450",
-      "states": [
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: Mega Evolution Ascended Heroes Collection - Erika/Larry - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-collection-erikalarry-assorted-43718450/",
       "was_price": null
@@ -653,10 +651,8 @@
       "price": 299.0,
       "release": "2026-05-22",
       "sku": "43756025",
-      "states": [
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: Mega Evolution Chaos Rising Booster - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-chaos-rising-booster-assorted-43756025/",
       "was_price": null
@@ -882,8 +878,7 @@
       "release": "2026-09-04",
       "sku": "43814121",
       "states": [
-        "NSW",
-        "SA"
+        "NSW"
       ],
       "status": "limited",
       "title": "Pokemon Trading Card Game: Mega Evolution - Ascended Heroes Tin - Assorted",
@@ -1022,8 +1017,7 @@
       "sku": "43818624",
       "states": [
         "NSW",
-        "QLD",
-        "SA"
+        "QLD"
       ],
       "status": "limited",
       "title": "Pokemon Trading Card Game: 30th Celebration Battle Deck - Assorted",
@@ -1178,7 +1172,6 @@
       "sku": "43848737",
       "states": [
         "NSW",
-        "SA",
         "WA"
       ],
       "status": "limited",
