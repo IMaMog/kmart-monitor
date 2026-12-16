@@ -917,10 +917,8 @@
       "price": 45.0,
       "release": "2026-09-15",
       "sku": "43818549",
-      "states": [
-        "WA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: 30th Celebration Pokemon ex Box - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-30th-celebration-pokemon-ex-box-assorted-43818549/",
       "was_price": null
@@ -977,10 +975,8 @@
       "price": 65.0,
       "release": "2026-09-15",
       "sku": "43818594",
-      "states": [
-        "NSW"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon TCG: 30th Celebration Binder Collection",
       "url": "https://www.kmart.com.au/product/pokemon-tcg:-30th-celebration-binder-collection-43818594/",
       "was_price": null
