@@ -446,10 +446,8 @@
       "price": 32.0,
       "release": "2026-02-13",
       "sku": "43718443",
-      "states": [
-        "SA"
-      ],
-      "status": "limited",
+      "states": [],
+      "status": "unavailable",
       "title": "Pokemon Trading Card Game: Mega Evolution Ascended Heroes Tech Sticker Collection - Assorted",
       "url": "https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-tech-sticker-collection-assorted-43718443/",
       "was_price": null
@@ -492,8 +490,7 @@
       "release": "2026-02-20",
       "sku": "43718702",
       "states": [
-        "QLD",
-        "SA"
+        "QLD"
       ],
       "status": "limited",
       "title": "Pokemon Trading Card Game: Mega Evolution - Ascended Heroes Mini Tins - Assorted",
